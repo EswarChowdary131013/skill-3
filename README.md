@@ -33,3 +33,4 @@ This project demonstrates advanced HQL operations using a `Product` entity:
 ## Notes
 - Sample products are auto-loaded only when table is empty.
 - Update `hibernate.connection.username` and `hibernate.connection.password` based on your local MySQL configuration.
+"# Skill-3" 
